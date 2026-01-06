@@ -1,0 +1,148 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zenless Zone Zero | Proyecto de Colaboraciones Musicales</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #1b1f3b, #0b0d18 70%);
+      color: #e6e6f0;
+    }
+    header {
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #ff2fdc, #6ae3ff);
+      color: #0b0d18;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      margin-bottom: 40px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.4);
+    }
+    h2 {
+      margin-top: 0;
+      color: #6ae3ff;
+      letter-spacing: 0.5px;
+    }
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ff2fdc, #6ae3ff);
+      color: #0b0d18;
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .rumors {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      color: #ff9df0;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.85rem;
+      color: #aaa;
+    }
+    .disclaimer {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Zenless Zone Zero</h1>
+  <p>Proyecto de Colaboraciones Musicales</p>
+</header><main>  <section>
+    <span class="tag">Información confirmada</span>
+    <h2>🎧 Colaboraciones musicales en desarrollo</h2>
+    <p>
+      El equipo de <strong>Zenless Zone Zero</strong> ha confirmado que se encuentra trabajando en 
+      <strong>futuras colaboraciones con artistas y cantantes</strong> para expandir la identidad sonora
+      y narrativa de Nueva Eridu.
+    </p>
+    <p>
+      Estas colaboraciones formarán parte de eventos especiales dentro del juego y estarán
+      integradas de manera orgánica al mundo urbano y caótico de ZZZ.
+    </p>
+  </section>  <section>
+    <h2>🔊 ¿Qué se sabe hasta ahora?</h2>
+    <ul>
+      <li>Las colaboraciones estarán enfocadas en <strong>artistas vocales</strong>.</li>
+      <li>Incluirán <strong>música original</strong> creada específicamente para el juego.</li>
+      <li>Habrá <strong>eventos temporales</strong> y contenido audiovisual exclusivo.</li>
+      <li>No se han anunciado fechas ni artistas de forma oficial.</li>
+    </ul>
+  </section>  <section>
+    <h2>🕵️‍♂️ Especulación de la comunidad</h2>
+    <p>
+      Aunque no existe confirmación oficial sobre los artistas participantes, la comunidad
+      ha comenzado a especular basándose en el estilo musical y visual del juego.
+    </p><div class="rumors">
+  <div class="card">
+    <h3>Artistas J‑Pop</h3>
+    <p>Voces potentes y estilos intensos que encajarían con el tono del juego.</p>
+  </div>
+  <div class="card">
+    <h3>Cantantes Underground</h3>
+    <p>Estética rebelde y urbana alineada con Nueva Eridu.</p>
+  </div>
+  <div class="card">
+    <h3>Colaboraciones sorpresa</h3>
+    <p>Artistas inesperados revelados junto a eventos especiales.</p>
+  </div>
+</div>
+
+  </section>  <section>
+    <h2>📅 Próximos anuncios</h2>
+    <p>
+      El equipo de desarrollo revelará más información a través de los canales oficiales
+      cuando las colaboraciones estén listas para ser anunciadas.
+    </p>
+    <p><strong>Estado:</strong> Próximamente</p>
+  </section>  <section class="disclaimer">
+    <p>
+      Este sitio tiene fines recreativos y no representa un anuncio oficial.
+      La información aquí presentada se basa en un escenario ficticio inspirado
+      en el estilo de comunicación de Zenless Zone Zero.
+    </p>
+  </section></main><footer>
+  © Zenless Zone Zero — Proyecto musical | Nueva Eridu
+</footer></body>
+</html>
